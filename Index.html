@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ярослав Кричун | Портфоліо</title>
+    <style>
+        /* ОСНОВНІ СТИЛІ (БІЗНЕС) */
+        :root {
+            --primary: #1e3a8a; 
+            --accent: #f59e0b;  
+            --bg: #f8fafc;
+            --text: #1e293b;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e40af 100%);
+            color: var(--white);
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 6px solid var(--accent);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -40px auto 40px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 10px;
+            height: 24px;
+            background-color: var(--accent);
+            margin-right: 15px;
+            border-radius: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        ul { list-style: none; }
+        ul li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+        ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* КНОПКА З БАСКЕТБОЛОМ */
+        .btn-basketball {
+            display: block;
+            width: fit-content;
+            margin: 0 auto 30px;
+            padding: 15px 35px;
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .btn-basketball:hover {
+            transform: scale(1.05) translateY(-3px);
+            background-color: #d97706;
+        }
+
+        /* Стиль для емодзі м'ячів */
+        .ball-emoji {
+            position: fixed;
+            font-size: 2.5rem;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        .contacts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .contact-link {
+            background: #f1f5f9;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            border: 1px solid #e2e8f0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ярослав Кричун</h1>
+        <p>Frontend-розробник | Спортсмен | Учень 9-Б класу</p>
+    </header>
+
+    <div class="container">
+        
+        <button class="btn-basketball" onclick="throwBalls()">🏀 Клікни для 3-очкового!</button>
+
+        <div class="card">
+            <h2>Про мене</h2>
+            <p>Я учень <b>9-Б класу школи №2</b> у місті <b>Могилів-Подільський</b>. Моє велике захоплення — <b>баскетбол</b>. Цей спорт навчив мене швидко приймати рішення, що дуже допомагає і в програмуванні.</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h2>IT Освіта</h2>
+                <ul>
+                    <li>4 роки в IT-школі "Logika"</li>
+                    <li>Вивчення мови Python</li>
+                    <li>Створення сайтів та Front-end</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Мої вміння</h2>
+                <ul>
+                    <li>HTML5 & CSS3</li>
+                    <li>Розробка інтерфейсів</li>
+                    <li>Діловий та бізнес дизайн</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Майбутнє</h2>
+            <p>Я бачу себе професійним розробником, який вміє створювати складні та красиві проєкти. Поєднання спортивного гарту та 4-річного досвіду в "Логіці" — це мій фундамент для успіху.</p>
+        </div>
+
+        <div class="card">
+            <h2>Контакти</h2>
+            <div class="contacts">
+                <a href="tel:068376267" class="contact-link">📞 068376267</a>
+                <a href="mailto:krichunyaroslav@gmail.com" class="contact-link">📧 krichunyaroslav@gmail.com</a>
+                <a href="https://t.me/Yaroslav" class="contact-link">✈️ Telegram: @Yaroslav</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ярослав Кричун. Всі права захищені.</p>
+    </footer>
+
+    <script>
+        function throwBalls() {
+            const count = 15;
+            for (let i = 0; i < count; i++) {
+                const ball = document.createElement('div');
+                ball.innerHTML = '🏀';
+                ball.className = 'ball-emoji';
+                
+                // Звідки вилітають (центр)
+                const startX = window.innerWidth / 2;
+                const startY = window.innerHeight / 2;
+                
+                ball.style.left = startX + 'px';
+                ball.style.top = startY + 'px';
+                document.body.appendChild(ball);
+
+                let vX = (Math.random() - 0.5) * 25;
+                let vY = (Math.random() - 0.8) * 30;
+                let pX = startX;
+                let pY = startY;
+                let g = 0.8; 
+                let op = 1;
+
+                const anim = setInterval(() => {
+                    vY += g;
+                    pX += vX;
+                    pY += vY;
+                    op -= 0.015;
+
+                    ball.style.left = pX + 'px';
+                    ball.style.top = pY + 'px';
+                    ball.style.opacity = op;
+
+                    if (op <= 0 || pY > window.innerHeight) {
+                        clearInterval(anim);
+                        ball.remove();
+                    }
+                }, 20);
+            }
+        }
+    </script>
+</body>
+</html>
